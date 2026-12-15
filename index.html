@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cory Stout — Paintings</title>
+<meta name="description" content="Paintings by Cory Stout.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <img class="hero__photo" src="assets/hero/cory-stout.jpg" alt="Cory Stout in a dark suit and sunglasses, hands pressed together, beneath a patterned dome">
+  <nav class="nav" aria-label="Sections">
+    <a href="#works">Works</a>
+    <a href="https://www.instagram.com/cory.paint/" rel="noopener">Instagram</a>
+  </nav>
+  <div class="hero__text">
+    <p class="hero__kicker">Paintings</p>
+    <h1 class="hero__name">Cory<br>Stout</h1>
+  </div>
+  <a class="hero__cue" href="#works">The works <span aria-hidden="true">↓</span></a>
+</header>
+
+<main>
+  <section class="works" id="works" aria-labelledby="works-title">
+    <h2 class="section-title" id="works-title">Works</h2>
+    <ul class="grid" id="grid"></ul>
+  </section>
+
+  <!-- About Cory: hidden until Cory supplies the text. Remove "hidden" and restore the nav link to show it. -->
+  <section class="about" id="about" aria-labelledby="about-title" hidden>
+    <h2 class="section-title" id="about-title">About Cory</h2>
+    <div class="about__body" id="about-body">
+      <p class="draft">About text to come, in Cory's words.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>© Cory Stout</span>
+  <a href="https://www.instagram.com/cory.paint/" rel="noopener">@cory.paint</a>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+  <button class="viewer__close" id="viewer-close" aria-label="Close">×</button>
+  <div class="viewer__stage">
+    <button class="viewer__arrow" id="viewer-prev" aria-label="Previous photo">‹</button>
+    <img id="viewer-img" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+    <button class="viewer__arrow" id="viewer-next" aria-label="Next photo">›</button>
+  </div>
+  <div class="viewer__info">
+    <h3 id="viewer-title"></h3>
+    <p id="viewer-meta"></p>
+    <p class="status" id="viewer-status"></p>
+    <p class="viewer__count" id="viewer-count"></p>
+    <a class="button" id="viewer-inquire" rel="noopener">Inquire</a>
+  </div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
