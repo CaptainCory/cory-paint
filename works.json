@@ -1,0 +1,5 @@
+[
+  { "slug": "fibonacci-flow", "title": "Fibonacci Flow", "size": "36 x 24 in", "frame": "silver metal frame", "status": "AVAILABLE", "images": ["assets/works/fibonacci-flow-1.jpg", "assets/works/fibonacci-flow-2.jpg", "assets/works/fibonacci-flow-3.jpg"], "instagram": "https://www.instagram.com/cory.paint/p/Dg_JpkMmPdz/" },
+  { "slug": "bold-stroke-6", "title": "Bold Stroke #6", "size": "36 x 26 in", "frame": "wood frame", "status": "AVAILABLE", "images": ["assets/works/bold-stroke-6-1.jpg", "assets/works/bold-stroke-6-2.jpg", "assets/works/bold-stroke-6-3.jpg"], "instagram": "https://www.instagram.com/cory.paint/p/Dg_JfqpGDG6/" },
+  { "slug": "the-weave", "title": "The Weave", "size": "36 x 24 in", "frame": "gold metal frame", "status": "AVAILABLE", "images": ["assets/works/the-weave-1.jpg", "assets/works/the-weave-2.jpg"], "instagram": "https://www.instagram.com/cory.paint/p/Dg_JRFgGLHz/" }
+]
