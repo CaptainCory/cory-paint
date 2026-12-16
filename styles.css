@@ -31,6 +31,8 @@ a { color: inherit; }
 .about__body { max-width: 62ch; font-size: clamp(17px, 1.6vw, 21px); }
 .about__body p + p { margin-top: 1em; }
 .draft { color: var(--muted); font-style: italic; }
+.about__body p:first-child { font-family: var(--display); font-size: clamp(24px, 3.2vw, 44px); line-height: 1.25; }
+.about__links { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; margin-top: 1.6em; }
 
 .footer { display: flex; justify-content: space-between; padding: 28px clamp(20px, 4vw, 56px); border-top: 1px solid var(--line); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 
