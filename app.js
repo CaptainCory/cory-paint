@@ -10,12 +10,15 @@ const el = (tag, attrs = {}, children = []) => {
 const metaLine = (work) => [work.size, work.frame].filter(Boolean).join(', ');
 const statusClass = (work) => (work.status === 'SOLD' ? 'status status--sold' : 'status');
 
-const card = (work, onOpen) =>
+const money = (work) => new Intl.NumberFormat('en-US', { style: 'currency', currency: work.currency, maximumFractionDigits: 0 }).format(work.price);
+
+const card = (work) =>
   el('li', {}, [
-    el('button', { className: 'card', type: 'button', onclick: () => onOpen(work), ariaLabel: `${work.title}, ${metaLine(work)}, ${work.status.toLowerCase()}. View photos.` }, [
+    el('a', { className: 'card', href: `works/${work.slug}/`, ariaLabel: `${work.title}, ${metaLine(work)}, ${money(work)}, ${work.status.toLowerCase()}. View details.` }, [
       el('img', { src: work.images[0], alt: `${work.title}, painting by Cory Stout`, loading: 'lazy', width: 1080, height: 1350 }),
       el('span', { className: 'card__title', textContent: work.title }),
       el('span', { className: 'card__meta', textContent: metaLine(work) }),
+      el('span', { className: 'card__price', textContent: money(work) }),
       el('span', { className: statusClass(work), textContent: work.status }),
     ]),
   ]);
@@ -58,5 +61,5 @@ const viewer = (() => {
 
 fetch('works.json')
   .then((response) => response.json())
-  .then((works) => document.getElementById('grid').append(...works.map((work) => card(work, viewer.open))))
+  .then((works) => document.getElementById('grid').append(...works.map(card)))
   .catch(() => { document.getElementById('grid').append(el('li', { textContent: 'The works could not be loaded.' })); });
